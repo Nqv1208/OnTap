@@ -1,0 +1,14 @@
+/Users/nqvinh/Documents/UTE/C#/OnTap/bin/Debug/net10.0/OnTap
+/Users/nqvinh/Documents/UTE/C#/OnTap/bin/Debug/net10.0/OnTap.deps.json
+/Users/nqvinh/Documents/UTE/C#/OnTap/bin/Debug/net10.0/OnTap.runtimeconfig.json
+/Users/nqvinh/Documents/UTE/C#/OnTap/bin/Debug/net10.0/OnTap.dll
+/Users/nqvinh/Documents/UTE/C#/OnTap/bin/Debug/net10.0/OnTap.pdb
+/Users/nqvinh/Documents/UTE/C#/OnTap/obj/Debug/net10.0/OnTap.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nqvinh/Documents/UTE/C#/OnTap/obj/Debug/net10.0/OnTap.AssemblyInfoInputs.cache
+/Users/nqvinh/Documents/UTE/C#/OnTap/obj/Debug/net10.0/OnTap.AssemblyInfo.cs
+/Users/nqvinh/Documents/UTE/C#/OnTap/obj/Debug/net10.0/OnTap.csproj.CoreCompileInputs.cache
+/Users/nqvinh/Documents/UTE/C#/OnTap/obj/Debug/net10.0/OnTap.dll
+/Users/nqvinh/Documents/UTE/C#/OnTap/obj/Debug/net10.0/refint/OnTap.dll
+/Users/nqvinh/Documents/UTE/C#/OnTap/obj/Debug/net10.0/OnTap.pdb
+/Users/nqvinh/Documents/UTE/C#/OnTap/obj/Debug/net10.0/OnTap.genruntimeconfig.cache
+/Users/nqvinh/Documents/UTE/C#/OnTap/obj/Debug/net10.0/ref/OnTap.dll
